@@ -1,0 +1,129 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Receitas FM Team - Design System
+Primary: Amber (Golden/Yellow tones)
+Secondary: Zinc (Dark grays/blacks)
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 98%;
+    --foreground: 240 6% 10%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 240 6% 10%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 240 6% 10%;
+
+    --primary: 38 92% 50%;  /* amber-500 */
+    --primary-foreground: 240 10% 3.9%; /* zinc-950 */
+
+    --secondary: 240 6% 90%;
+    --secondary-foreground: 240 6% 10%;
+
+    --muted: 240 5% 96%;
+    --muted-foreground: 240 4% 46%;
+
+    --accent: 38 92% 50%; /* amber-500 */
+    --accent-foreground: 240 10% 3.9%; /* zinc-950 */
+
+    --destructive: 0 84.2% 60.2%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 240 6% 90%;
+    --input: 240 6% 90%;
+    --ring: 38 92% 50%; /* amber-500 */
+    
+    /* Custom recipe app colors */
+    --recipe-amber: 38 92% 50%; /* amber-500 */
+    --recipe-amber-dark: 35 91% 40%;
+    --recipe-zinc: 240 10% 3.9%; /* zinc-950 */
+    --recipe-zinc-light: 240 6% 10%;
+    --recipe-gradient: linear-gradient(135deg, hsl(38 92% 50%), hsl(35 91% 40%));
+    
+    /* Shadows */
+    --shadow-recipe: 0 10px 30px -10px hsl(38 92% 50% / 0.2);
+    --shadow-card: 0 4px 20px -4px hsl(240 10% 3.9% / 0.1);
+
+    --radius: 0.5rem;
+
+    --sidebar-background: 0 0% 98%;
+
+    --sidebar-foreground: 240 5.3% 26.1%;
+
+    --sidebar-primary: 240 5.9% 10%;
+
+    --sidebar-primary-foreground: 0 0% 98%;
+
+    --sidebar-accent: 240 4.8% 95.9%;
+
+    --sidebar-accent-foreground: 240 5.9% 10%;
+
+    --sidebar-border: 220 13% 91%;
+
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+
+  .dark {
+    --background: 240 10% 3.9%; /* zinc-950 */
+    --foreground: 0 0% 98%;
+
+    --card: 240 10% 5%;
+    --card-foreground: 0 0% 98%;
+
+    --popover: 240 10% 5%;
+    --popover-foreground: 0 0% 98%;
+
+    --primary: 38 92% 50%; /* amber-500 */
+    --primary-foreground: 240 10% 3.9%; /* zinc-950 */
+
+    --secondary: 240 4% 16%;
+    --secondary-foreground: 0 0% 98%;
+
+    --muted: 240 4% 16%;
+    --muted-foreground: 240 5% 65%;
+
+    --accent: 38 92% 50%; /* amber-500 */
+    --accent-foreground: 240 10% 3.9%; /* zinc-950 */
+
+    --destructive: 0 62.8% 30.6%;
+    --destructive-foreground: 0 0% 98%;
+
+    --border: 240 4% 16%;
+    --input: 240 4% 16%;
+    --ring: 38 92% 50%; /* amber-500 */
+    --sidebar-background: 240 5.9% 10%;
+    --sidebar-foreground: 240 4.8% 95.9%;
+    --sidebar-primary: 224.3 76.3% 48%;
+    --sidebar-primary-foreground: 0 0% 100%;
+    --sidebar-accent: 240 3.7% 15.9%;
+    --sidebar-accent-foreground: 240 4.8% 95.9%;
+    --sidebar-border: 240 3.7% 15.9%;
+    --sidebar-ring: 217.2 91.2% 59.8%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+@layer components {
+  .recipe-card {
+    @apply bg-card border border-border hover:shadow-[var(--shadow-card)] transition-all duration-300;
+  }
+  
+  .recipe-card:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-recipe);
+  }
+}
