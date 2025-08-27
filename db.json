@@ -1,0 +1,30 @@
+{
+  "recipe-ratings": [
+    {
+      "id": "receita-1",
+      "recipeId": "receita-1",
+      "recipeName": "Bolo de Chocolate Fit",
+      "totalRating": 15,
+      "totalRatings": 3,
+      "averageRating": 5.0,
+      "ratings": {
+        "user-1": 5,
+        "user-2": 5,
+        "user-3": 5
+      }
+    },
+    {
+      "id": "receita-2",
+      "recipeId": "receita-2",
+      "recipeName": "Panqueca de Aveia",
+      "totalRating": 12,
+      "totalRatings": 3,
+      "averageRating": 4.0,
+      "ratings": {
+        "user-1": 4,
+        "user-2": 4,
+        "user-3": 4
+      }
+    }
+  ]
+}
